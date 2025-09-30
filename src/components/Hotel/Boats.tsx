@@ -187,7 +187,7 @@ const Hotel: React.FC = () => {
             }}
           >
             <span>🎯</span>
-            Excursions
+            Vouchers
           </button>
         </div>
         
