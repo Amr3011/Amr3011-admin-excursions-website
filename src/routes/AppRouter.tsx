@@ -1,6 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import Excursions from "../components/excursions/excursions";
-import Boats from "../components/Hotel/boats";
+import Boats from "../components/Hotel/Boats";
 
 const AppRouter = () => {
   return (
