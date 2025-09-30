@@ -33,12 +33,10 @@ interface ApiResponse {
   summary: Summary;
 }
 
-
 const Excursions: React.FC = () => {
   const navigate = useNavigate();
   const [excursionsData, setExcursionsData] = useState<ExcursionData[]>([]);
   const [summary, setSummary] = useState<Summary | null>(null);
-  const [dateRange, setDateRange] = useState<DateRange | null>(null);
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string>("");
 
@@ -70,7 +68,6 @@ const Excursions: React.FC = () => {
       if (result.success) {
         setExcursionsData(result.data);
         setSummary(result.summary);
-        setDateRange(result.dateRange);
       } else {
         setError("Failed to load data");
       }
