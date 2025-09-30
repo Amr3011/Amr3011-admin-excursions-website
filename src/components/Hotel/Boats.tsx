@@ -135,31 +135,45 @@ const Hotel: React.FC = () => {
         {/* Header */}
         <div
           style={{
-            position: "relative",
-            textAlign: "center",
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
             marginBottom: "30px",
+            flexWrap: "wrap",
+            gap: "20px",
           }}
         >
+          <h1
+            style={{
+              flex: "1",
+              textAlign: "center",
+              fontSize: "clamp(24px, 5vw, 32px)",
+              fontWeight: "bold",
+              color: "#333",
+              margin: "0",
+            }}
+          >
+            Boats Report
+          </h1>
+          
           {/* Navigation Button */}
           <button
             onClick={() => navigate("/excursions")}
             style={{
-              position: "absolute",
-              top: "0",
-              right: "0",
-              padding: "12px 20px",
+              padding: "10px 16px",
               background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
               color: "white",
               border: "none",
               borderRadius: "12px",
-              fontSize: "14px",
+              fontSize: "12px",
               fontWeight: "600",
               cursor: "pointer",
               transition: "all 0.3s ease",
               boxShadow: "0 4px 15px rgba(102, 126, 234, 0.4)",
               display: "flex",
               alignItems: "center",
-              gap: "8px",
+              gap: "6px",
+              flexShrink: 0,
             }}
             onMouseEnter={(e) => {
               const target = e.target as HTMLButtonElement;
@@ -175,18 +189,10 @@ const Hotel: React.FC = () => {
             <span>🎯</span>
             Excursions
           </button>
-
-          <h1
-            style={{
-              fontSize: "32px",
-              fontWeight: "bold",
-              color: "#333",
-              marginBottom: "10px",
-            }}
-          >
-            Boats Report
-          </h1>
-          <p style={{ color: "#666", fontSize: "16px" }}>
+        </div>
+        
+        <div style={{ textAlign: "center", marginBottom: "30px" }}>
+          <p style={{ color: "#666", fontSize: "14px" }}>
             Period-based boats financial overview
           </p>
         </div>

@@ -133,50 +133,57 @@ const Excursions: React.FC = () => {
         {/* Header */}
         <div
           style={{
-            position: "relative",
-            textAlign: "center",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
             marginBottom: "30px",
+            gap: "16px",
           }}
         >
           {/* Navigation Button */}
-          <button
-            onClick={() => navigate("/boats")}
-            style={{
-              position: "absolute",
-              top: "0",
-              right: "0",
-              padding: "12px 20px",
-              background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-              color: "white",
-              border: "none",
-              borderRadius: "12px",
-              fontSize: "14px",
-              fontWeight: "600",
-              cursor: "pointer",
-              transition: "all 0.3s ease",
-              boxShadow: "0 4px 15px rgba(102, 126, 234, 0.4)",
-              display: "flex",
-              alignItems: "center",
-              gap: "8px",
-            }}
-            onMouseEnter={(e) => {
-              const target = e.target as HTMLButtonElement;
-              target.style.transform = "translateY(-2px)";
-              target.style.boxShadow = "0 6px 20px rgba(102, 126, 234, 0.5)";
-            }}
-            onMouseLeave={(e) => {
-              const target = e.target as HTMLButtonElement;
-              target.style.transform = "translateY(0px)";
-              target.style.boxShadow = "0 4px 15px rgba(102, 126, 234, 0.4)";
-            }}
-          >
-            <span>🚢</span>
-            Boats
-          </button>
+          <div style={{ 
+            width: "100%", 
+            display: "flex", 
+            justifyContent: "flex-end",
+            marginBottom: "8px"
+          }}>
+            <button
+              onClick={() => navigate("/boats")}
+              style={{
+                padding: "10px 16px",
+                background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+                color: "white",
+                border: "none",
+                borderRadius: "10px",
+                fontSize: "13px",
+                fontWeight: "600",
+                cursor: "pointer",
+                transition: "all 0.3s ease",
+                boxShadow: "0 4px 15px rgba(102, 126, 234, 0.4)",
+                display: "flex",
+                alignItems: "center",
+                gap: "6px",
+                maxWidth: "fit-content",
+              }}
+              onMouseEnter={(e) => {
+                const target = e.target as HTMLButtonElement;
+                target.style.transform = "translateY(-2px)";
+                target.style.boxShadow = "0 6px 20px rgba(102, 126, 234, 0.5)";
+              }}
+              onMouseLeave={(e) => {
+                const target = e.target as HTMLButtonElement;
+                target.style.transform = "translateY(0px)";
+                target.style.boxShadow = "0 4px 15px rgba(102, 126, 234, 0.4)";
+              }}
+            >
+              <span>🚢</span>
+              Boats
+            </button>
+          </div>
 
           <h1
             style={{
-              fontSize: "32px",
+              fontSize: "28px",
               fontWeight: "bold",
               color: "#333",
               marginBottom: "10px",
